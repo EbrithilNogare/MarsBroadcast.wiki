@@ -1,0 +1,6 @@
+- [ ] Create graphics
+  - [ ] Create rover
+  - [ ] Create aliens
+  - [ ] Create tiles
+  - [ ] Create GUI (battery, temperature, $O_2$)
+  - [ ] Create helicopter?
