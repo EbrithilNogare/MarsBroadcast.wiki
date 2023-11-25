@@ -7,10 +7,17 @@
   - [ ] Create GUI (battery, temperature, $O_2$)
   - [ ] Create a helicopter?
 - [ ] Audio
+  - [ ] Ambient mars sounds
   - [ ] Rover sounds
   - [ ] Voice commands
-    - [ ] Hey, clean these
-    - [ ] 
+    - [ ] Hey, clean these trails
+    - [ ] Hey, fill this water
+- [ ] Scenes
+  - [ ] Menu
+  - [ ] Main game
+  - [ ] End screen
+    - [ ] Success
+    - [ ] Game over
 
 
 
