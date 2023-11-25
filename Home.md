@@ -9,6 +9,9 @@
     - [x] Battery
     - [ ] Temperature
     - [ ] $O_2$ meter
+  - [ ] End screen
+    - [ ] Success
+    - [ ] Game over
   - [ ] Create a helicopter?
 - [ ] Audio
   - [ ] Ambient mars sound
