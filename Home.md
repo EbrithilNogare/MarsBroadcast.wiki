@@ -2,13 +2,13 @@
 
 - [ ] Graphics
   - [x] Create rover
-  - [ ] Create aliens
+  - [x] Create aliens
   - [x] Create tiles
-  - [ ] Create footstep
+  - [x] Create footstep
   - [ ] Create GUI
     - [x] Battery
-    - [ ] Temperature
-    - [ ] $O_2$ meter
+    - [x] Temperature
+    - [x] $O_2$ meter
   - [ ] End screen
     - [ ] Success
     - [ ] Game over
