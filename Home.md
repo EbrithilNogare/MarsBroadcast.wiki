@@ -31,3 +31,4 @@
 # Resources
 
 https://fontmeme.com/fonts/minecraft-font/
+https://pixabay.com/service/license-summary/
