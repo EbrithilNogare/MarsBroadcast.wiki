@@ -22,9 +22,9 @@
 - [ ] Scenes
   - [x] Menu
   - [ ] Main game
-  - [ ] End screen
-    - [ ] Success
-    - [ ] Game over
+  - [x] End screen
+    - [x] Success
+    - [x] Game over
 
 
 
