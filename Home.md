@@ -3,10 +3,10 @@
 - [ ] Graphics
   - [x] Create rover
   - [ ] Create aliens
-  - [ ] Create tiles
-  - [ ] Create trails
+  - [x] Create tiles
+  - [ ] Create footstep
   - [ ] Create GUI
-    - [ ] Battery
+    - [x] Battery
     - [ ] Temperature
     - [ ] $O_2$ meter
   - [ ] Create a helicopter?
