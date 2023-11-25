@@ -5,7 +5,7 @@
   - [x] Create aliens
   - [x] Create tiles
   - [x] Create footstep
-  - [ ] Create GUI
+  - [x] Create GUI
     - [x] Battery
     - [x] Temperature
     - [x] $O_2$ meter
