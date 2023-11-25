@@ -4,6 +4,7 @@
   - [x] Create rover
   - [ ] Create aliens
   - [ ] Create tiles
+  - [ ] Create trails
   - [ ] Create GUI
     - [ ] Battery
     - [ ] Temperature
