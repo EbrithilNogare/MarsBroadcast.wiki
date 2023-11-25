@@ -4,14 +4,17 @@
   - [x] Create rover
   - [ ] Create aliens
   - [ ] Create tiles
-  - [ ] Create GUI (battery, temperature, $O_2$)
+  - [ ] Create GUI
+    - [ ] Battery
+    - [ ] Temperature
+    - [ ] $O_2$ meter
   - [ ] Create a helicopter?
 - [ ] Audio
-  - [ ] Ambient mars sounds
+  - [ ] Ambient mars sound
   - [ ] Rover sounds
   - [ ] Voice commands
-    - [ ] Hey, clean these trails
-    - [ ] Hey, fill this water
+    - [ ] "Hey, clean these trails"
+    - [ ] "Hey, fill this water"
 - [ ] Scenes
   - [ ] Menu
   - [ ] Main game
