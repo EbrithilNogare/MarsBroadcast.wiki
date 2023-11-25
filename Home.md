@@ -21,6 +21,7 @@
     - [ ] "Hey, fill this water"
 - [ ] Scenes
   - [x] Menu
+  - [ ] Tutorial
   - [ ] Main game
   - [x] End screen
     - [x] Success
