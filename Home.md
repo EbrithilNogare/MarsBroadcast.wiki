@@ -17,7 +17,7 @@
     - [ ] "Hey, clean these trails"
     - [ ] "Hey, fill this water"
 - [ ] Scenes
-  - [ ] Menu
+  - [x] Menu
   - [ ] Main game
   - [ ] End screen
     - [ ] Success
