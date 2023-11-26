@@ -1,6 +1,6 @@
 # Tasks
 
-- [ ] Graphics
+- [x] Graphics
   - [x] Create rover
   - [x] Create aliens
   - [x] Create tiles
@@ -9,19 +9,19 @@
     - [x] Battery
     - [x] Temperature
     - [x] $O_2$ meter
-  - [ ] End screen
-    - [ ] Success
-    - [ ] Game over
-  - [ ] Create a helicopter?
+  - [x] End screen
+    - [x] Success
+    - [x] Game over
+  - [-] Create a helicopter?
 - [ ] Audio
-  - [ ] Ambient mars sound
-  - [ ] Rover sounds
+  - [x] Ambient mars sound
+  - [x] Rover sounds
   - [ ] Voice commands
     - [ ] "Hey, clean these trails"
     - [ ] "Hey, fill this water"
 - [ ] Scenes
   - [x] Menu
-  - [ ] Tutorial
+  - [x] Tutorial
   - [ ] Main game
   - [x] End screen
     - [x] Success
